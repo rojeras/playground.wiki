@@ -8,7 +8,7 @@ Let's try to get a link to another page, like
 # This does not work.
 ## But this does
 
-###Heading
+### Heading
 
 Detta fungera bättre.
 
