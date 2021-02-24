@@ -13,7 +13,7 @@ Let's try to get a link to another page, like
 Detta fungera bättre.
 
 Strunta i att titta hela tiden.
-
+Låt oss länka [page-2](page2.md)
 Det verkar vara chromium preview som är buggig.
 
 
